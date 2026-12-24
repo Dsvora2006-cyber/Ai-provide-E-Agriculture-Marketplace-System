@@ -1,0 +1,19 @@
+# Nested duplicate project folder
+/E-Agriculture/
+
+# Logs and temporary debug outputs
+*.log
+sms_log.txt
+db_output.html
+db_result.txt
+schema_dump.txt
+cart_schema_output.txt
+
+# Environment, IDE, and Python cache
+.env
+.env.*
+.vscode/
+__pycache__/
+*.pyc
+venv/
+.venv/

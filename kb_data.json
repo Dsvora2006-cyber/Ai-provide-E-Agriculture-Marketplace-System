@@ -1,0 +1,1699 @@
+[
+    {
+        "id": 1,
+        "category": "Crop Management Support",
+        "question": "How do I select the right crop for my region?",
+        "answer": "Choose crops based on soil type, climate, water availability, and market demand.",
+        "keywords": [
+            "select",
+            "right crop",
+            "region",
+            "choose crops"
+        ]
+    },
+    {
+        "id": 2,
+        "category": "Crop Management Support",
+        "question": "When is the best time to sow wheat?",
+        "answer": "Wheat is usually sown during October\u2013November (Rabi season).",
+        "keywords": [
+            "best time",
+            "sow wheat",
+            "october",
+            "november",
+            "rabi"
+        ]
+    },
+    {
+        "id": 3,
+        "category": "Crop Management Support",
+        "question": "What is the ideal spacing for cotton plants?",
+        "answer": "Generally 90 cm \u00d7 45 cm spacing is recommended.",
+        "keywords": [
+            "ideal spacing",
+            "cotton plants",
+            "90 cm",
+            "45 cm"
+        ]
+    },
+    {
+        "id": 4,
+        "category": "Crop Management Support",
+        "question": "How much water does rice require?",
+        "answer": "Rice requires standing water during early growth but controlled irrigation later.",
+        "keywords": [
+            "water",
+            "rice",
+            "require",
+            "irrigation"
+        ]
+    },
+    {
+        "id": 5,
+        "category": "Crop Management Support",
+        "question": "What fertilizer is best for maize?",
+        "answer": "Balanced NPK fertilizer based on soil test results.",
+        "keywords": [
+            "fertilizer",
+            "best",
+            "maize",
+            "npk"
+        ]
+    },
+    {
+        "id": 6,
+        "category": "Crop Management Support",
+        "question": "How can I control weeds naturally?",
+        "answer": "Use mulching, crop rotation, and manual weeding.",
+        "keywords": [
+            "control weeds",
+            "naturally",
+            "mulching",
+            "crop rotation"
+        ]
+    },
+    {
+        "id": 7,
+        "category": "Crop Management Support",
+        "question": "What are signs of nutrient deficiency in crops?",
+        "answer": "Yellow leaves, stunted growth, poor flowering.",
+        "keywords": [
+            "signs",
+            "nutrient deficiency",
+            "yellow leaves",
+            "stunted growth"
+        ]
+    },
+    {
+        "id": 8,
+        "category": "Crop Management Support",
+        "question": "How can I increase crop yield?",
+        "answer": "Use quality seeds, proper irrigation, fertilizers, and pest control.",
+        "keywords": [
+            "increase",
+            "crop yield",
+            "quality seeds",
+            "irrigation"
+        ]
+    },
+    {
+        "id": 9,
+        "category": "Crop Management Support",
+        "question": "What is drip irrigation?",
+        "answer": "A water-saving irrigation system delivering water directly to roots.",
+        "keywords": [
+            "drip irrigation",
+            "water-saving",
+            "roots"
+        ]
+    },
+    {
+        "id": 10,
+        "category": "Crop Management Support",
+        "question": "How do I prevent fungal diseases?",
+        "answer": "Use resistant varieties and apply recommended fungicides.",
+        "keywords": [
+            "prevent",
+            "fungal diseases",
+            "fungicides"
+        ]
+    },
+    {
+        "id": 11,
+        "category": "Soil Health Support",
+        "question": "How often should I test my soil?",
+        "answer": "Every 2\u20133 years.",
+        "keywords": [
+            "often",
+            "test",
+            "soil"
+        ]
+    },
+    {
+        "id": 12,
+        "category": "Soil Health Support",
+        "question": "Where can I get soil testing done?",
+        "answer": "At government soil testing labs or agriculture centers.",
+        "keywords": [
+            "where",
+            "soil testing",
+            "labs"
+        ]
+    },
+    {
+        "id": 13,
+        "category": "Soil Health Support",
+        "question": "What is soil pH?",
+        "answer": "It measures soil acidity or alkalinity.",
+        "keywords": [
+            "soil pH",
+            "acidity",
+            "alkalinity"
+        ]
+    },
+    {
+        "id": 14,
+        "category": "Soil Health Support",
+        "question": "What is the ideal soil pH for most crops?",
+        "answer": "Between 6.0 and 7.5.",
+        "keywords": [
+            "ideal",
+            "soil pH",
+            "6.0",
+            "7.5"
+        ]
+    },
+    {
+        "id": 15,
+        "category": "Soil Health Support",
+        "question": "How can I improve soil fertility?",
+        "answer": "Add compost, organic manure, and balanced fertilizers.",
+        "keywords": [
+            "improve",
+            "soil fertility",
+            "compost",
+            "manure"
+        ]
+    },
+    {
+        "id": 16,
+        "category": "Soil Health Support",
+        "question": "What is green manure?",
+        "answer": "Crops grown and mixed into soil to improve fertility.",
+        "keywords": [
+            "green manure",
+            "fertility"
+        ]
+    },
+    {
+        "id": 17,
+        "category": "Soil Health Support",
+        "question": "How can I reduce soil erosion?",
+        "answer": "Plant cover crops and build bunds.",
+        "keywords": [
+            "reduce",
+            "soil erosion",
+            "cover crops",
+            "bunds"
+        ]
+    },
+    {
+        "id": 18,
+        "category": "Soil Health Support",
+        "question": "What is organic farming?",
+        "answer": "Farming without synthetic fertilizers and pesticides.",
+        "keywords": [
+            "organic farming",
+            "synthetic",
+            "pesticides"
+        ]
+    },
+    {
+        "id": 19,
+        "category": "Soil Health Support",
+        "question": "How does crop rotation improve soil?",
+        "answer": "It prevents nutrient depletion and pest buildup.",
+        "keywords": [
+            "crop rotation",
+            "improve",
+            "soil"
+        ]
+    },
+    {
+        "id": 20,
+        "category": "Soil Health Support",
+        "question": "What is vermicomposting?",
+        "answer": "Composting using earthworms.",
+        "keywords": [
+            "vermicomposting",
+            "earthworms"
+        ]
+    },
+    {
+        "id": 21,
+        "category": "Pest & Disease Support",
+        "question": "What is Integrated Pest Management (IPM)?",
+        "answer": "Eco-friendly pest control combining biological and chemical methods.",
+        "keywords": [
+            "Integrated Pest Management",
+            "IPM",
+            "eco-friendly"
+        ]
+    },
+    {
+        "id": 22,
+        "category": "Pest & Disease Support",
+        "question": "How can I identify pest damage?",
+        "answer": "Look for holes in leaves, discoloration, and weak plants.",
+        "keywords": [
+            "identify",
+            "pest damage",
+            "holes"
+        ]
+    },
+    {
+        "id": 23,
+        "category": "Pest & Disease Support",
+        "question": "What is biological pest control?",
+        "answer": "Using natural predators to control pests.",
+        "keywords": [
+            "biological pest control",
+            "natural predators"
+        ]
+    },
+    {
+        "id": 24,
+        "category": "Pest & Disease Support",
+        "question": "Are pesticides harmful?",
+        "answer": "Improper use can harm humans and the environment.",
+        "keywords": [
+            "pesticides",
+            "harmful"
+        ]
+    },
+    {
+        "id": 25,
+        "category": "Pest & Disease Support",
+        "question": "How often should pesticides be sprayed?",
+        "answer": "Only when pest levels exceed economic threshold levels.",
+        "keywords": [
+            "often",
+            "pesticides",
+            "sprayed"
+        ]
+    },
+    {
+        "id": 26,
+        "category": "Irrigation & Water Management",
+        "question": "How much water does sugarcane need?",
+        "answer": "Regular irrigation every 10\u201315 days depending on soil.",
+        "keywords": [
+            "water",
+            "sugarcane",
+            "need"
+        ]
+    },
+    {
+        "id": 27,
+        "category": "Irrigation & Water Management",
+        "question": "What is sprinkler irrigation?",
+        "answer": "Water sprayed over crops like rainfall.",
+        "keywords": [
+            "sprinkler irrigation",
+            "sprayed",
+            "rainfall"
+        ]
+    },
+    {
+        "id": 28,
+        "category": "Irrigation & Water Management",
+        "question": "How to conserve water in farming?",
+        "answer": "Use drip irrigation and rainwater harvesting.",
+        "keywords": [
+            "conserve water",
+            "drip irrigation",
+            "rainwater"
+        ]
+    },
+    {
+        "id": 29,
+        "category": "Irrigation & Water Management",
+        "question": "What is rainfed farming?",
+        "answer": "Farming dependent only on rainfall.",
+        "keywords": [
+            "rainfed farming",
+            "rainfall"
+        ]
+    },
+    {
+        "id": 30,
+        "category": "Irrigation & Water Management",
+        "question": "How can I prevent waterlogging?",
+        "answer": "Ensure proper drainage systems.",
+        "keywords": [
+            "prevent",
+            "waterlogging",
+            "drainage"
+        ]
+    },
+    {
+        "id": 31,
+        "category": "Government Schemes & Subsidies",
+        "question": "What is PM-KISAN scheme?",
+        "answer": "Financial support scheme by the Government of India providing income support to farmers.",
+        "keywords": [
+            "PM-KISAN",
+            "scheme",
+            "financial support"
+        ]
+    },
+    {
+        "id": 32,
+        "category": "Government Schemes & Subsidies",
+        "question": "What is Pradhan Mantri Fasal Bima Yojana?",
+        "answer": "Crop insurance scheme by Government of India to protect against crop loss.",
+        "keywords": [
+            "PMFBY",
+            "Pradhan Mantri Fasal Bima Yojana",
+            "insurance"
+        ]
+    },
+    {
+        "id": 33,
+        "category": "Government Schemes & Subsidies",
+        "question": "How can I apply for a farming subsidy?",
+        "answer": "Visit the agriculture department office or official portal.",
+        "keywords": [
+            "apply",
+            "farming subsidy",
+            "portal"
+        ]
+    },
+    {
+        "id": 34,
+        "category": "Government Schemes & Subsidies",
+        "question": "Is there subsidy for drip irrigation?",
+        "answer": "Yes, under micro-irrigation schemes.",
+        "keywords": [
+            "subsidy",
+            "drip irrigation",
+            "micro-irrigation"
+        ]
+    },
+    {
+        "id": 35,
+        "category": "Government Schemes & Subsidies",
+        "question": "What documents are required for schemes?",
+        "answer": "Aadhaar card, land records, bank details.",
+        "keywords": [
+            "documents",
+            "aadhaar",
+            "land records"
+        ]
+    },
+    {
+        "id": 36,
+        "category": "Market & Pricing Support",
+        "question": "How can I check today\u2019s crop prices?",
+        "answer": "Through mandis or online portals like e-NAM.",
+        "keywords": [
+            "check",
+            "crop prices",
+            "mandis",
+            "e-NAM"
+        ]
+    },
+    {
+        "id": 37,
+        "category": "Market & Pricing Support",
+        "question": "What is Minimum Support Price (MSP)?",
+        "answer": "A guaranteed price set by the Government of India.",
+        "keywords": [
+            "Minimum Support Price",
+            "MSP"
+        ]
+    },
+    {
+        "id": 38,
+        "category": "Market & Pricing Support",
+        "question": "When should I sell my crops?",
+        "answer": "When market demand and prices are favorable.",
+        "keywords": [
+            "when",
+            "sell",
+            "crops"
+        ]
+    },
+    {
+        "id": 39,
+        "category": "Market & Pricing Support",
+        "question": "What affects crop prices?",
+        "answer": "Supply, demand, weather, exports.",
+        "keywords": [
+            "affects",
+            "crop prices",
+            "supply",
+            "demand"
+        ]
+    },
+    {
+        "id": 40,
+        "category": "Market & Pricing Support",
+        "question": "What is contract farming?",
+        "answer": "Agreement between farmer and buyer at fixed price.",
+        "keywords": [
+            "contract farming",
+            "agreement"
+        ]
+    },
+    {
+        "id": 41,
+        "category": "Equipment & Machinery",
+        "question": "How can I get tractor subsidy?",
+        "answer": "Apply through state agriculture schemes.",
+        "keywords": [
+            "tractor",
+            "subsidy",
+            "apply"
+        ]
+    },
+    {
+        "id": 42,
+        "category": "Equipment & Machinery",
+        "question": "What is a seed drill?",
+        "answer": "Machine used for sowing seeds evenly.",
+        "keywords": [
+            "seed drill",
+            "machine",
+            "sowing"
+        ]
+    },
+    {
+        "id": 43,
+        "category": "Equipment & Machinery",
+        "question": "How to maintain farm machinery?",
+        "answer": "Regular cleaning and servicing.",
+        "keywords": [
+            "maintain",
+            "farm machinery",
+            "cleaning"
+        ]
+    },
+    {
+        "id": 44,
+        "category": "Equipment & Machinery",
+        "question": "What is power tiller used for?",
+        "answer": "Land preparation.",
+        "keywords": [
+            "power tiller",
+            "land preparation"
+        ]
+    },
+    {
+        "id": 45,
+        "category": "Equipment & Machinery",
+        "question": "Is there government support for farm tools?",
+        "answer": "Yes, subsidy programs are available.",
+        "keywords": [
+            "government support",
+            "farm tools",
+            "subsidy"
+        ]
+    },
+    {
+        "id": 46,
+        "category": "Organic & Sustainable Farming",
+        "question": "What is natural farming?",
+        "answer": "Chemical-free farming using local inputs.",
+        "keywords": [
+            "natural farming",
+            "chemical-free"
+        ]
+    },
+    {
+        "id": 47,
+        "category": "Organic & Sustainable Farming",
+        "question": "What is crop diversification?",
+        "answer": "Growing multiple crops instead of one.",
+        "keywords": [
+            "crop diversification",
+            "multiple crops"
+        ]
+    },
+    {
+        "id": 48,
+        "category": "Organic & Sustainable Farming",
+        "question": "How to prepare organic pesticide?",
+        "answer": "Use neem extract or cow-based formulations.",
+        "keywords": [
+            "prepare",
+            "organic pesticide",
+            "neem"
+        ]
+    },
+    {
+        "id": 49,
+        "category": "Organic & Sustainable Farming",
+        "question": "What is mulching?",
+        "answer": "Covering soil with organic material.",
+        "keywords": [
+            "mulching",
+            "covering soil"
+        ]
+    },
+    {
+        "id": 50,
+        "category": "Organic & Sustainable Farming",
+        "question": "Why is biodiversity important in farming?",
+        "answer": "It improves resilience and productivity.",
+        "keywords": [
+            "biodiversity",
+            "important",
+            "resilience"
+        ]
+    },
+    {
+        "id": 51,
+        "category": "General Customer Support",
+        "question": "How can I contact agriculture support helpline?",
+        "answer": "Call your state agriculture helpline number.",
+        "keywords": [
+            "contact",
+            "helpline",
+            "support"
+        ]
+    },
+    {
+        "id": 52,
+        "category": "General Customer Support",
+        "question": "Can I get expert advice online?",
+        "answer": "Yes, through agriculture portals and apps.",
+        "keywords": [
+            "expert advice",
+            "online",
+            "portals"
+        ]
+    },
+    {
+        "id": 53,
+        "category": "General Customer Support",
+        "question": "How do I register my farm details?",
+        "answer": "Visit local agriculture office.",
+        "keywords": [
+            "register",
+            "farm details",
+            "office"
+        ]
+    },
+    {
+        "id": 54,
+        "category": "General Customer Support",
+        "question": "How do I update bank details for schemes?",
+        "answer": "Through official scheme portal.",
+        "keywords": [
+            "update",
+            "bank details",
+            "portal"
+        ]
+    },
+    {
+        "id": 55,
+        "category": "General Customer Support",
+        "question": "What if my subsidy is delayed?",
+        "answer": "Contact the agriculture department office.",
+        "keywords": [
+            "subsidy",
+            "delayed",
+            "contact"
+        ]
+    },
+    {
+        "id": 56,
+        "category": "Seasonal Farming",
+        "question": "What crops grow in Kharif season?",
+        "answer": "Rice, maize, cotton.",
+        "keywords": [
+            "Kharif",
+            "crops",
+            "rice",
+            "maize",
+            "cotton"
+        ]
+    },
+    {
+        "id": 57,
+        "category": "Seasonal Farming",
+        "question": "What crops grow in Rabi season?",
+        "answer": "Wheat, mustard, gram.",
+        "keywords": [
+            "Rabi",
+            "crops",
+            "wheat",
+            "mustard",
+            "gram"
+        ]
+    },
+    {
+        "id": 58,
+        "category": "Seasonal Farming",
+        "question": "What is Zaid season?",
+        "answer": "Short summer cropping season.",
+        "keywords": [
+            "Zaid",
+            "season",
+            "summer"
+        ]
+    },
+    {
+        "id": 59,
+        "category": "Seasonal Farming",
+        "question": "How to protect crops from frost?",
+        "answer": "Use light irrigation and cover crops.",
+        "keywords": [
+            "protect",
+            "frost",
+            "irrigation"
+        ]
+    },
+    {
+        "id": 60,
+        "category": "Seasonal Farming",
+        "question": "How to prepare land before monsoon?",
+        "answer": "Deep ploughing and leveling.",
+        "keywords": [
+            "prepare land",
+            "monsoon",
+            "ploughing"
+        ]
+    },
+    {
+        "id": 61,
+        "category": "Climate & Weather Support",
+        "question": "How does climate change affect farming?",
+        "answer": "Irregular rainfall and temperature stress.",
+        "keywords": [
+            "climate change",
+            "rainfall",
+            "temperature stress"
+        ]
+    },
+    {
+        "id": 62,
+        "category": "Climate & Weather Support",
+        "question": "How to protect crops from drought?",
+        "answer": "Use drought-resistant varieties.",
+        "keywords": [
+            "protect",
+            "drought",
+            "resistant"
+        ]
+    },
+    {
+        "id": 63,
+        "category": "Climate & Weather Support",
+        "question": "What is weather-based crop advisory?",
+        "answer": "Guidance based on forecast data.",
+        "keywords": [
+            "weather-based",
+            "crop advisory",
+            "forecast"
+        ]
+    },
+    {
+        "id": 64,
+        "category": "Climate & Weather Support",
+        "question": "How to reduce heat stress in crops?",
+        "answer": "Proper irrigation and shade.",
+        "keywords": [
+            "reduce",
+            "heat stress",
+            "irrigation",
+            "shade"
+        ]
+    },
+    {
+        "id": 65,
+        "category": "Climate & Weather Support",
+        "question": "Where can I check weather updates?",
+        "answer": "Through agriculture apps and IMD forecasts.",
+        "keywords": [
+            "check",
+            "weather updates",
+            "IMD"
+        ]
+    },
+    {
+        "id": 66,
+        "category": "Seed & Nursery Support",
+        "question": "How to select certified seeds?",
+        "answer": "Buy from authorized dealers.",
+        "keywords": [
+            "select",
+            "certified seeds",
+            "dealers"
+        ]
+    },
+    {
+        "id": 67,
+        "category": "Seed & Nursery Support",
+        "question": "What is seed treatment?",
+        "answer": "Treating seeds before sowing to prevent disease.",
+        "keywords": [
+            "seed treatment",
+            "prevent disease"
+        ]
+    },
+    {
+        "id": 68,
+        "category": "Seed & Nursery Support",
+        "question": "How to store seeds safely?",
+        "answer": "Keep in cool, dry place.",
+        "keywords": [
+            "store seeds",
+            "safely",
+            "cool",
+            "dry"
+        ]
+    },
+    {
+        "id": 69,
+        "category": "Seed & Nursery Support",
+        "question": "What is hybrid seed?",
+        "answer": "Seed developed by cross-breeding for higher yield.",
+        "keywords": [
+            "hybrid seed",
+            "cross-breeding",
+            "yield"
+        ]
+    },
+    {
+        "id": 70,
+        "category": "Seed & Nursery Support",
+        "question": "Are hybrid seeds reusable?",
+        "answer": "No, yield reduces in next generation.",
+        "keywords": [
+            "hybrid seeds",
+            "reusable",
+            "yield"
+        ]
+    },
+    {
+        "id": 71,
+        "category": "Financial & Loan Support",
+        "question": "How can I apply for a crop loan?",
+        "answer": "Through banks under KCC scheme.",
+        "keywords": [
+            "apply",
+            "crop loan",
+            "KCC"
+        ]
+    },
+    {
+        "id": 72,
+        "category": "Financial & Loan Support",
+        "question": "What is Kisan Credit Card?",
+        "answer": "Loan facility for farmers.",
+        "keywords": [
+            "Kisan Credit Card",
+            "KCC",
+            "loan"
+        ]
+    },
+    {
+        "id": 73,
+        "category": "Financial & Loan Support",
+        "question": "Is crop insurance mandatory?",
+        "answer": "Optional but recommended.",
+        "keywords": [
+            "crop insurance",
+            "mandatory",
+            "optional"
+        ]
+    },
+    {
+        "id": 74,
+        "category": "Financial & Loan Support",
+        "question": "How to repay agricultural loan?",
+        "answer": "Through bank installments.",
+        "keywords": [
+            "repay",
+            "agricultural loan",
+            "installments"
+        ]
+    },
+    {
+        "id": 75,
+        "category": "Financial & Loan Support",
+        "question": "What if my crop fails?",
+        "answer": "Claim insurance under PMFBY.",
+        "keywords": [
+            "crop fails",
+            "insurance",
+            "PMFBY"
+        ]
+    },
+    {
+        "id": 76,
+        "category": "Post-Harvest Support",
+        "question": "How to store grains safely?",
+        "answer": "Use dry storage and pest control methods.",
+        "keywords": [
+            "store grains",
+            "safely",
+            "dry storage"
+        ]
+    },
+    {
+        "id": 77,
+        "category": "Post-Harvest Support",
+        "question": "What is cold storage?",
+        "answer": "Temperature-controlled storage facility.",
+        "keywords": [
+            "cold storage",
+            "temperature-controlled"
+        ]
+    },
+    {
+        "id": 78,
+        "category": "Post-Harvest Support",
+        "question": "How to reduce post-harvest loss?",
+        "answer": "Proper packaging and transport.",
+        "keywords": [
+            "reduce",
+            "post-harvest loss",
+            "packaging"
+        ]
+    },
+    {
+        "id": 79,
+        "category": "Post-Harvest Support",
+        "question": "What is grading of produce?",
+        "answer": "Sorting based on quality.",
+        "keywords": [
+            "grading",
+            "produce",
+            "quality"
+        ]
+    },
+    {
+        "id": 80,
+        "category": "Post-Harvest Support",
+        "question": "Why is packaging important?",
+        "answer": "Prevents damage and improves price.",
+        "keywords": [
+            "packaging",
+            "important",
+            "damage",
+            "price"
+        ]
+    },
+    {
+        "id": 81,
+        "category": "Advanced Farming Support",
+        "question": "What is precision farming?",
+        "answer": "Technology-based farming using data.",
+        "keywords": [
+            "precision farming",
+            "technology",
+            "data"
+        ]
+    },
+    {
+        "id": 82,
+        "category": "Advanced Farming Support",
+        "question": "What is hydroponics?",
+        "answer": "Growing plants without soil.",
+        "keywords": [
+            "hydroponics",
+            "without soil"
+        ]
+    },
+    {
+        "id": 83,
+        "category": "Advanced Farming Support",
+        "question": "What is greenhouse farming?",
+        "answer": "Growing crops in controlled environment.",
+        "keywords": [
+            "greenhouse farming",
+            "controlled environment"
+        ]
+    },
+    {
+        "id": 84,
+        "category": "Advanced Farming Support",
+        "question": "What is smart farming?",
+        "answer": "Use of IoT and sensors in agriculture.",
+        "keywords": [
+            "smart farming",
+            "IoT",
+            "sensors"
+        ]
+    },
+    {
+        "id": 85,
+        "category": "Advanced Farming Support",
+        "question": "What is drone farming?",
+        "answer": "Using drones for spraying and monitoring.",
+        "keywords": [
+            "drone farming",
+            "drones",
+            "spraying"
+        ]
+    },
+    {
+        "id": 86,
+        "category": "Complaint & Helpdesk",
+        "question": "How do I file a complaint about scheme payment?",
+        "answer": "Through official portal or agriculture office.",
+        "keywords": [
+            "file",
+            "complaint",
+            "scheme payment"
+        ]
+    },
+    {
+        "id": 87,
+        "category": "Complaint & Helpdesk",
+        "question": "What if I receive damaged seeds?",
+        "answer": "Contact supplier immediately.",
+        "keywords": [
+            "damaged seeds",
+            "contact supplier"
+        ]
+    },
+    {
+        "id": 88,
+        "category": "Complaint & Helpdesk",
+        "question": "How do I report pest outbreak?",
+        "answer": "Inform agriculture department.",
+        "keywords": [
+            "report",
+            "pest outbreak",
+            "inform"
+        ]
+    },
+    {
+        "id": 89,
+        "category": "Complaint & Helpdesk",
+        "question": "Can I get refund for faulty equipment?",
+        "answer": "Depends on seller\u2019s policy.",
+        "keywords": [
+            "refund",
+            "faulty equipment",
+            "policy"
+        ]
+    },
+    {
+        "id": 90,
+        "category": "Complaint & Helpdesk",
+        "question": "Where can I get expert consultation?",
+        "answer": "Krishi Vigyan Kendra (KVK).",
+        "keywords": [
+            "expert consultation",
+            "KVK",
+            "Krishi Vigyan Kendra"
+        ]
+    },
+    {
+        "id": 91,
+        "category": "Digital Agriculture Support",
+        "question": "What is e-NAM?",
+        "answer": "Online trading platform for agricultural commodities.",
+        "keywords": [
+            "e-NAM",
+            "trading platform",
+            "commodities"
+        ]
+    },
+    {
+        "id": 92,
+        "category": "Digital Agriculture Support",
+        "question": "Can I sell crops online?",
+        "answer": "Yes, through e-market platforms.",
+        "keywords": [
+            "sell crops",
+            "online",
+            "e-market"
+        ]
+    },
+    {
+        "id": 93,
+        "category": "Digital Agriculture Support",
+        "question": "How do I track subsidy status?",
+        "answer": "Through scheme portal.",
+        "keywords": [
+            "track",
+            "subsidy status",
+            "portal"
+        ]
+    },
+    {
+        "id": 94,
+        "category": "Digital Agriculture Support",
+        "question": "What documents are needed for online registration?",
+        "answer": "Aadhaar, land records, bank account.",
+        "keywords": [
+            "documents",
+            "online registration",
+            "aadhaar"
+        ]
+    },
+    {
+        "id": 95,
+        "category": "Digital Agriculture Support",
+        "question": "Is digital payment safe for farmers?",
+        "answer": "Yes, if done through secure platforms.",
+        "keywords": [
+            "digital payment",
+            "safe",
+            "farmers"
+        ]
+    },
+    {
+        "id": 96,
+        "category": "\ud83c\udf1f Miscellaneous Support",
+        "question": "What is farm mechanization?",
+        "answer": "Use of machines to increase efficiency.",
+        "keywords": [
+            "farm mechanization",
+            "machines",
+            "efficiency"
+        ]
+    },
+    {
+        "id": 97,
+        "category": "\ud83c\udf1f Miscellaneous Support",
+        "question": "How to reduce farming cost?",
+        "answer": "Use efficient inputs and government support.",
+        "keywords": [
+            "reduce",
+            "farming cost",
+            "efficiency"
+        ]
+    },
+    {
+        "id": 98,
+        "category": "\ud83c\udf1f Miscellaneous Support",
+        "question": "What is value addition in farming?",
+        "answer": "Processing raw produce to increase profit.",
+        "keywords": [
+            "value addition",
+            "processing",
+            "profit"
+        ]
+    },
+    {
+        "id": 99,
+        "category": "\ud83c\udf1f Miscellaneous Support",
+        "question": "How can I join a Farmer Producer Organization (FPO)?",
+        "answer": "Register with local FPO office.",
+        "keywords": [
+            "join",
+            "FPO",
+            "Farmer Producer Organization"
+        ]
+    },
+    {
+        "id": 100,
+        "category": "\ud83c\udf1f Miscellaneous Support",
+        "question": "Where can I get continuous farming updates?",
+        "answer": "From agriculture department websites and mobile apps.",
+        "keywords": [
+            "continuous",
+            "farming updates",
+            "websites",
+            "apps"
+        ]
+    },
+    {
+        "id": 101,
+        "category": "\ud83d\udcb3 Payment & Transaction Support",
+        "question": "What payment methods are accepted?",
+        "answer": "UPI, debit cards, credit cards, and net banking.",
+        "keywords": [
+            "payment",
+            "UPI",
+            "debit",
+            "credit",
+            "net banking",
+            "methods"
+        ]
+    },
+    {
+        "id": 102,
+        "category": "\ud83d\udcb3 Payment & Transaction Support",
+        "question": "Is online payment safe?",
+        "answer": "Yes, secure payment gateways are used.",
+        "keywords": [
+            "safe",
+            "online payment",
+            "secure",
+            "gateway"
+        ]
+    },
+    {
+        "question": "What is the best time to sow wheat?",
+        "answer": "Wheat is usually sown from October to December, depending on region and climate.",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "wheat",
+            "sow",
+            "time",
+            "October",
+            "December"
+        ],
+        "id": 103
+    },
+    {
+        "question": "Which soil is best for rice cultivation?",
+        "answer": "Clayey soil with good water retention is best for rice.",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "soil",
+            "rice",
+            "clayey",
+            "water retention"
+        ],
+        "id": 104
+    },
+    {
+        "question": "How much water is required for sugarcane?",
+        "answer": "Sugarcane needs regular irrigation, especially during growth stage (1500\u20132500 mm annually).",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "water",
+            "sugarcane",
+            "irrigation"
+        ],
+        "id": 105
+    },
+    {
+        "question": "What is crop rotation?",
+        "answer": "Growing different crops in sequence on the same land to improve soil fertility.",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "crop rotation",
+            "sequence",
+            "soil fertility"
+        ],
+        "id": 106
+    },
+    {
+        "question": "Which crop grows in less water?",
+        "answer": "Crops like millet, pulses, and mustard require less water.",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "less water",
+            "crop",
+            "millet",
+            "pulses",
+            "mustard"
+        ],
+        "id": 107
+    },
+    {
+        "question": "How to improve soil fertility?",
+        "answer": "Use organic manure, compost, crop rotation, and balanced fertilizers.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "improve",
+            "soil fertility",
+            "organic manure",
+            "compost"
+        ],
+        "id": 108
+    },
+    {
+        "question": "What is NPK fertilizer?",
+        "answer": "It contains Nitrogen (N), Phosphorus (P), and Potassium (K) for plant growth.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "NPK fertilizer",
+            "Nitrogen",
+            "Phosphorus",
+            "Potassium"
+        ],
+        "id": 109
+    },
+    {
+        "question": "What is soil testing?",
+        "answer": "It checks soil nutrients and helps farmers choose correct fertilizers.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "soil testing",
+            "nutrients",
+            "fertilizers"
+        ],
+        "id": 110
+    },
+    {
+        "question": "Which fertilizer is best for vegetables?",
+        "answer": "Organic compost and balanced NPK fertilizers are best.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "fertilizer",
+            "vegetables",
+            "organic compost",
+            "NPK"
+        ],
+        "id": 111
+    },
+    {
+        "question": "How often should fertilizer be applied?",
+        "answer": "Depends on crop type, usually 2\u20133 times during growth stage.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "often",
+            "fertilizer",
+            "applied",
+            "growth stage"
+        ],
+        "id": 112
+    },
+    {
+        "question": "How to control pests naturally?",
+        "answer": "Use neem oil, organic pesticides, and biological control methods.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "control pests",
+            "naturally",
+            "neem oil",
+            "biological"
+        ],
+        "id": 113
+    },
+    {
+        "question": "What causes plant diseases?",
+        "answer": "Fungi, bacteria, viruses, and poor environmental conditions.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "plant diseases",
+            "fungi",
+            "bacteria",
+            "viruses"
+        ],
+        "id": 114
+    },
+    {
+        "question": "What is integrated pest management (IPM)?",
+        "answer": "Using biological, chemical, and cultural methods to control pests.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "integrated pest management",
+            "IPM",
+            "biological",
+            "chemical"
+        ],
+        "id": 115
+    },
+    {
+        "question": "How to identify plant disease?",
+        "answer": "Look for yellow leaves, spots, wilting, or abnormal growth.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "identify",
+            "plant disease",
+            "yellow leaves",
+            "spots",
+            "wilting"
+        ],
+        "id": 116
+    },
+    {
+        "question": "Which pesticide is safe?",
+        "answer": "Use recommended eco-friendly and government-approved pesticides.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "pesticide",
+            "safe",
+            "eco-friendly",
+            "government-approved"
+        ],
+        "id": 117
+    },
+    {
+        "question": "How does weather affect crops?",
+        "answer": "Rain, temperature, and humidity directly impact crop growth.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "weather",
+            "affect",
+            "crops",
+            "rain",
+            "temperature",
+            "humidity"
+        ],
+        "id": 118
+    },
+    {
+        "question": "What is drip irrigation?",
+        "answer": "A method that delivers water directly to plant roots, saving water.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "drip irrigation",
+            "water",
+            "plant roots",
+            "saving water"
+        ],
+        "id": 119
+    },
+    {
+        "question": "Which irrigation method saves water?",
+        "answer": "Drip and sprinkler irrigation.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "irrigation method",
+            "saves water",
+            "drip",
+            "sprinkler"
+        ],
+        "id": 120
+    },
+    {
+        "question": "What to do in drought conditions?",
+        "answer": "Use drought-resistant crops and water-saving techniques.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "drought",
+            "drought-resistant crops",
+            "water-saving"
+        ],
+        "id": 121
+    },
+    {
+        "question": "How to check weather forecast?",
+        "answer": "Use mobile apps or government agriculture websites.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "check",
+            "weather forecast",
+            "mobile apps",
+            "websites"
+        ],
+        "id": 122
+    },
+    {
+        "question": "How can farmers sell crops online?",
+        "answer": "Through agriculture e-marketplace platforms.",
+        "category": "Market & Selling",
+        "keywords": [
+            "farmers",
+            "sell crops",
+            "online",
+            "e-marketplace"
+        ],
+        "id": 123
+    },
+    {
+        "question": "What is MSP (Minimum Support Price)?",
+        "answer": "Government-fixed price to protect farmers from low rates.",
+        "category": "Market & Selling",
+        "keywords": [
+            "MSP",
+            "Minimum Support Price",
+            "government-fixed price"
+        ],
+        "id": 124
+    },
+    {
+        "question": "How to get best price for crops?",
+        "answer": "Compare market rates and sell at the right time.",
+        "category": "Market & Selling",
+        "keywords": [
+            "best price",
+            "crops",
+            "compare market rates"
+        ],
+        "id": 125
+    },
+    {
+        "question": "What is digital payment in farming?",
+        "answer": "Online payment methods like UPI, bank transfer.",
+        "category": "Market & Selling",
+        "keywords": [
+            "digital payment",
+            "farming",
+            "UPI",
+            "bank transfer"
+        ],
+        "id": 126
+    },
+    {
+        "question": "How to find nearby buyers?",
+        "answer": "Use marketplace apps with location-based search.",
+        "category": "Market & Selling",
+        "keywords": [
+            "find",
+            "nearby buyers",
+            "marketplace apps",
+            "location-based"
+        ],
+        "id": 127
+    },
+    {
+        "question": "How does your chatbot help farmers?",
+        "answer": "It answers farming questions, gives crop advice, and helps in selling products.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "chatbot",
+            "help farmers",
+            "farming questions",
+            "crop advice"
+        ],
+        "id": 128
+    },
+    {
+        "question": "What AI technology is used?",
+        "answer": "Natural Language Processing (NLP) to understand farmer queries.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "AI technology",
+            "Natural Language Processing",
+            "NLP",
+            "queries"
+        ],
+        "id": 129
+    },
+    {
+        "question": "Can chatbot work in local language?",
+        "answer": "Yes, it can support Gujarati, Hindi, and English.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "chatbot",
+            "local language",
+            "Gujarati",
+            "Hindi",
+            "English"
+        ],
+        "id": 130
+    },
+    {
+        "question": "How does chatbot give accurate answers?",
+        "answer": "It uses trained data, agriculture knowledge, and predefined responses.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "chatbot",
+            "accurate answers",
+            "trained data",
+            "agriculture knowledge"
+        ],
+        "id": 131
+    },
+    {
+        "question": "What are benefits of AI in agriculture?",
+        "answer": "Better decision-making, time saving, and improved productivity.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "benefits",
+            "AI",
+            "agriculture",
+            "decision-making",
+            "productivity"
+        ],
+        "id": 132
+    },
+    {
+        "question": "What is precision farming?",
+        "answer": "Using technology (AI, sensors) to optimize crop production.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "precision farming",
+            "technology",
+            "AI",
+            "sensors",
+            "crop production"
+        ],
+        "id": 133
+    },
+    {
+        "question": "What is organic farming?",
+        "answer": "Farming without chemical fertilizers and pesticides.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "organic farming",
+            "chemical fertilizers",
+            "pesticides"
+        ],
+        "id": 134
+    },
+    {
+        "question": "What is hydroponics?",
+        "answer": "Growing plants without soil using nutrient-rich water.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "hydroponics",
+            "growing plants",
+            "without soil",
+            "nutrient-rich water"
+        ],
+        "id": 135
+    },
+    {
+        "question": "What is greenhouse farming?",
+        "answer": "Growing crops in controlled environment.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "greenhouse farming",
+            "growing crops",
+            "controlled environment"
+        ],
+        "id": 136
+    },
+    {
+        "question": "How can AI predict crop yield?",
+        "answer": "By analyzing weather, soil, and historical data.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "AI",
+            "predict crop yield",
+            "weather",
+            "soil",
+            "historical data"
+        ],
+        "id": 137
+    },
+    {
+        "question": "1. What is crop rotation and why is it important?",
+        "answer": "\ud83d\udc49 Crop rotation is the practice of growing different types of crops on the same land in a planned sequence over seasons or years. For example, a farmer may grow wheat in one season and pulses in the next.\n\n\ud83d\udc49 This method is important because it helps maintain soil fertility, reduces pest and disease buildup, and improves crop yield. Different crops use different nutrients, so rotating them prevents soil nutrient depletion.\n\n\ud83d\udc49 It also reduces the need for chemical fertilizers and pesticides, making farming more sustainable and cost-effective for farmers.",
+        "category": "Basic Farming Questions",
+        "keywords": [
+            "crop rotation",
+            "important",
+            "soil fertility",
+            "sustainable"
+        ],
+        "id": 138
+    },
+    {
+        "question": "2. How can farmers improve soil fertility naturally?",
+        "answer": "\ud83d\udc49 Farmers can improve soil fertility by using organic methods such as compost, farmyard manure, green manure, and crop rotation. These natural inputs add essential nutrients like nitrogen, phosphorus, and potassium to the soil.\n\n\ud83d\udc49 Another effective method is planting leguminous crops like beans and peas, which fix nitrogen in the soil. This increases soil productivity without harmful chemicals.\n\n\ud83d\udc49 Maintaining proper soil moisture, avoiding overuse of chemicals, and regular soil testing also help in preserving soil health and improving long-term productivity.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "improve soil fertility",
+            "naturally",
+            "organic methods",
+            "compost"
+        ],
+        "id": 139
+    },
+    {
+        "question": "3. What is Integrated Pest Management (IPM)?",
+        "answer": "\ud83d\udc49 Integrated Pest Management (IPM) is an eco-friendly approach used to control pests in agriculture by combining multiple methods instead of relying only on chemical pesticides.\n\n\ud83d\udc49 It includes biological control (using natural predators), cultural practices (crop rotation), mechanical methods (traps), and limited use of safe pesticides.\n\n\ud83d\udc49 IPM reduces environmental damage, lowers farming costs, and ensures safer food production, making it a sustainable farming practice.",
+        "category": "Pest & Disease Control",
+        "keywords": [
+            "Integrated Pest Management",
+            "IPM",
+            "eco-friendly",
+            "control pests"
+        ],
+        "id": 140
+    },
+    {
+        "question": "4. How does weather affect crop production?",
+        "answer": "\ud83d\udc49 Weather plays a very important role in agriculture because crops depend on temperature, rainfall, humidity, and sunlight for growth.\n\n\ud83d\udc49 Too much rain can cause flooding and damage crops, while too little rain leads to drought conditions. Temperature changes can also affect flowering and crop maturity.\n\n\ud83d\udc49 Farmers must monitor weather forecasts to plan sowing, irrigation, and harvesting, which helps reduce risks and increase crop yield.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "weather",
+            "affect crop production",
+            "rainfall",
+            "temperature"
+        ],
+        "id": 141
+    },
+    {
+        "question": "5. What is drip irrigation and its advantages?",
+        "answer": "\ud83d\udc49 Drip irrigation is a modern irrigation method where water is supplied directly to the roots of plants through pipes and emitters.\n\n\ud83d\udc49 This system reduces water wastage because water is delivered slowly and precisely where it is needed. It also helps in reducing weed growth and soil erosion.\n\n\ud83d\udc49 Drip irrigation is highly useful in water-scarce areas and improves crop productivity while saving water and labor costs.",
+        "category": "Weather & Irrigation",
+        "keywords": [
+            "drip irrigation",
+            "advantages",
+            "water wastage",
+            "water-scarce"
+        ],
+        "id": 142
+    },
+    {
+        "question": "6. How does an E-Agriculture Marketplace help farmers?",
+        "answer": "\ud83d\udc49 An E-Agriculture marketplace is an online platform where farmers can sell their crops directly to buyers such as wholesalers, retailers, or consumers.\n\n\ud83d\udc49 It removes middlemen, allowing farmers to get better prices for their products. Farmers can compare market rates, check demand, and sell at the right time.\n\n\ud83d\udc49 It also provides features like digital payments, order tracking, and market insights, improving transparency and efficiency in agriculture.",
+        "category": "Market & Selling",
+        "keywords": [
+            "E-Agriculture Marketplace",
+            "help farmers",
+            "sell crops online",
+            "better prices"
+        ],
+        "id": 143
+    },
+    {
+        "question": "7. How does an AI chatbot help farmers in agriculture?",
+        "answer": "\ud83d\udc49 An AI chatbot helps farmers by providing instant answers to their agriculture-related questions such as crop selection, pest control, fertilizer usage, and weather updates.\n\n\ud83d\udc49 It uses Natural Language Processing (NLP) to understand farmer queries in simple language and give accurate responses. It can also support local languages like Gujarati or Hindi.\n\n\ud83d\udc49 This reduces dependency on experts, saves time, and ensures farmers get correct guidance anytime, improving decision-making and productivity.",
+        "category": "AI Chatbot",
+        "keywords": [
+            "AI chatbot",
+            "help farmers",
+            "agriculture",
+            "instant answers"
+        ],
+        "id": 144
+    },
+    {
+        "question": "8. What is organic farming and its benefits?",
+        "answer": "\ud83d\udc49 Organic farming is a method of agriculture that avoids the use of chemical fertilizers and pesticides. Instead, it uses natural inputs like compost, manure, and biological pest control.\n\n\ud83d\udc49 It improves soil health, protects the environment, and produces healthier food products. Organic farming also reduces pollution and promotes biodiversity.\n\n\ud83d\udc49 Although it may require more effort, it is sustainable and increasingly demanded in the market, giving farmers better profit opportunities.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "organic farming",
+            "benefits",
+            "chemical-free",
+            "soil health"
+        ],
+        "id": 145
+    },
+    {
+        "question": "9. What is precision farming?",
+        "answer": "\ud83d\udc49 Precision farming is an advanced agricultural technique that uses technology like AI, sensors, GPS, and data analytics to monitor and manage crops efficiently.\n\n\ud83d\udc49 Farmers can analyze soil conditions, crop health, and weather data to make better decisions regarding irrigation, fertilization, and harvesting.\n\n\ud83d\udc49 This method reduces waste, increases productivity, and helps farmers use resources more efficiently, leading to higher profits.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "precision farming",
+            "advanced agricultural technique",
+            "technology",
+            "AI"
+        ],
+        "id": 146
+    },
+    {
+        "question": "10. How can AI predict crop yield?",
+        "answer": "\ud83d\udc49 AI predicts crop yield by analyzing historical data, weather conditions, soil quality, and crop patterns. It uses machine learning models to identify trends and make accurate predictions.\n\n\ud83d\udc49 Farmers can use these predictions to plan better, choose the right crops, and manage risks like drought or pests.\n\n\ud83d\udc49 This helps in improving productivity, reducing losses, and ensuring better planning in agriculture.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "AI",
+            "predict crop yield",
+            "historical data",
+            "machine learning"
+        ],
+        "id": 147
+    },
+    {
+        "question": "11. What is soil testing and why is it important?",
+        "answer": "\ud83d\udc49 Soil testing is the process of analyzing soil to determine its nutrient content, pH level, and overall health.\n\n\ud83d\udc49 It helps farmers understand which nutrients are lacking and which fertilizers should be used. This avoids unnecessary use of chemicals and reduces costs.\n\n\ud83d\udc49 Regular soil testing improves crop yield, maintains soil fertility, and promotes sustainable farming practices.",
+        "category": "Soil & Fertilizer Questions",
+        "keywords": [
+            "soil testing",
+            "important",
+            "nutrient content",
+            "pH level"
+        ],
+        "id": 148
+    },
+    {
+        "question": "12. What are the benefits of crop diversification?",
+        "answer": "\ud83d\udc49 Crop diversification means growing different types of crops instead of relying on a single crop.\n\n\ud83d\udc49 It reduces risk because if one crop fails due to disease or weather, others may still survive. It also improves soil health and increases income sources.\n\n\ud83d\udc49 This method helps farmers achieve stable income and sustainable farming.",
+        "category": "Advanced Questions",
+        "keywords": [
+            "benefits",
+            "crop diversification",
+            "different types of crops",
+            "reduces risk"
+        ],
+        "id": 149
+    }
+]
